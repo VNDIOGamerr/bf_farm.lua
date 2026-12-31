@@ -104,7 +104,7 @@ local function __Init_ExecutorPolyfills()
         local cd = tonumber(cooldownSec) or 20
         if not warnCooldowns[key] or (now - warnCooldowns[key]) >= cd then
             warnCooldowns[key] = now
-            warn("[RealKid Hub] " .. tostring(msg))
+            warn("[ThanhKieu Hub] " .. tostring(msg))
         end
     end
 
@@ -452,7 +452,7 @@ end
 
 function Library:CreateWindow(o)
 	o = o or {}
-	local name = o.Name or "realkidHub"
+	local name = o.Name or "ThanhKieu Hub"
 	local subtitle = o.Subtitle or "premium"
 	local themePair = Library.Themes[o.Theme or "Violet"] or Library.Themes.Violet
 	local accent = o.Accent or themePair[1]
@@ -6559,7 +6559,7 @@ function RK.Hop_InitServerHopTab(__up)
                     if not isfolder(ctx.now) then
                         makefolder(ctx.ref46)
                     end
-                    ctx.realKidHub = ctx.env:MakeWindow({ Title = "RealKid Hub", SubTitle = "Menu Hop", ScriptFolder = ctx.ref46 })
+                    ctx.realKidHub = ctx.env:MakeWindow({ Title = "ThanhKieu Hub", SubTitle = "Menu Hop", ScriptFolder = ctx.ref46 })
                     ctx.hopInitServerHopTabHelper = RK.UI_HopInitServerHopTabHelper_2({
                         { ctx.realKidHub },
                         { ctx.eSPBerries },
@@ -7042,14 +7042,14 @@ function RK.ServerHop_DiscordWebhookURL(__up)
         else
             tbl = {}
             val = tbl
-            tbl.username = "RealKid Hub"
+            tbl.username = "ThanhKieu Hub"
             val.avatar_url = "https://tr.rbxcdn.com/180DAY-d5470ba3b1b29648c7ac8e16fb89ce36/150/150/Image/Png/noFilter"
             tbl = {}
             tbl2 = {}
             tbl3 = arg3
             strVal = tbl
             tbl = tbl2
-            tbl2 = tbl3 or "RealKid Hub Notification"
+            tbl2 = tbl3 or "ThanhKieu Hub Notification"
             tbl.title = tbl2
             tbl.color = 39423
             tbl4 = {
@@ -7074,7 +7074,7 @@ function RK.ServerHop_DiscordWebhookURL(__up)
                 tbl2[3] = tbl5
             end
             tbl.fields = tbl2
-            tbl4 = { text = "RealKid Hub" }
+            tbl4 = { text = "ThanhKieu Hub" }
             tbl.footer = tbl4
             tbl5 = os.date("!%Y-%m-%dT%H:%M:%SZ")
             tbl.timestamp = tbl5
@@ -9740,7 +9740,7 @@ function RK.Route_Sea1ColosseumCrowdFavorite(__up)
             findFirstChild[5] = tbl8
             findFirstChild[6] = tbl9
             findFirstChild[7] = tbl11
-            return upVal4(nil, findFirstChild, "RealKid Hub • Báo cáo tài khoản")
+            return upVal4(nil, findFirstChild, "ThanhKieu Hub • Báo cáo tài khoản")
         else
             return false, "Dữ liệu nhân vật chưa tải"
         end
@@ -43940,7 +43940,7 @@ function RK.SeaEvent_AutoCraftAnchor_2(__up)
         end
         upVal1.Controls.AutoCraftItemSharkAnchor:Set(false)
         upVal2:Notify({
-            Title = "RealKid Hub Craft",
+            Title = "ThanhKieu Hub Craft",
             Text = upVal3("Đã có Shark Anchor hoặc Monster Magnet. Đã dừng tự chế."),
             Duration = 5,
         })
@@ -67842,7 +67842,7 @@ function RK.Fruit_WebhookFruitRarities(__up)
                             tmp2 = _G.WebhookFruitRarities or {}
                             tmp = table.find(tmp2, rarity)
                             if tmp then
-                                return upVal2("🍎 Đã cất trái: " .. arg1 .. "\nĐộ hiếm: " .. rarity, nil, "RealKid Hub • Trái đã cất")
+                                return upVal2("🍎 Đã cất trái: " .. arg1 .. "\nĐộ hiếm: " .. rarity, nil, "ThanhKieu Hub • Trái đã cất")
                             else
                                 return false
                             end
@@ -68824,7 +68824,7 @@ function RK.ESP_AutoBerry_2(__up)
                                 if collectionService == 0 then
                                     if _G.AutoHopBerry then
                                         if _G.AutoBerry then
-                                            tbl2 = { Title = "RealKid Hub" }
+                                            tbl2 = { Title = "ThanhKieu Hub" }
                                             autoBerry2 = upVal3("Đang hop server tìm berry")
                                             tbl2.Text = autoBerry2
                                             tbl2.Image = "rbxassetid://96220014754961"
@@ -68841,7 +68841,7 @@ function RK.ESP_AutoBerry_2(__up)
                             if collectionService == 0 then
                                 if _G.AutoHopBerry then
                                     if _G.AutoBerry then
-                                        tbl2 = { Title = "RealKid Hub" }
+                                        tbl2 = { Title = "ThanhKieu Hub" }
                                         autoBerry2 = upVal3("Đang hop server tìm berry")
                                         tbl2.Text = autoBerry2
                                         tbl2.Image = "rbxassetid://96220014754961"
@@ -68858,7 +68858,7 @@ function RK.ESP_AutoBerry_2(__up)
                         if inst == 0 then
                             if _G.AutoHopBerry then
                                 if _G.AutoBerry then
-                                    tbl2 = { Title = "RealKid Hub" }
+                                    tbl2 = { Title = "ThanhKieu Hub" }
                                     autoBerry2 = upVal3("Đang hop server tìm berry")
                                     tbl2.Text = autoBerry2
                                     tbl2.Image = "rbxassetid://96220014754961"
@@ -68875,7 +68875,7 @@ function RK.ESP_AutoBerry_2(__up)
                     if inst == 0 then
                         if _G.AutoHopBerry then
                             if _G.AutoBerry then
-                                tbl2 = { Title = "RealKid Hub" }
+                                tbl2 = { Title = "ThanhKieu Hub" }
                                 autoBerry2 = upVal3("Đang hop server tìm berry")
                                 tbl2.Text = autoBerry2
                                 tbl2.Image = "rbxassetid://96220014754961"
@@ -89681,7 +89681,7 @@ function RK.Hub_Main(__up)
         })
         ctx.createWindow, ctx.targetCFrame_516 = uiLib.CreateWindow, uiLib
         local mainWindow = ctx.createWindow(ctx.targetCFrame_516, {
-            Name = "RealKid Hub",
+            Name = "ThanhKieu Hub",
             Subtitle = "Blox Fruits",
             Theme = "Ice",
             ToggleKey = Enum.KeyCode.LeftControl,
@@ -89695,7 +89695,7 @@ function RK.Hub_Main(__up)
             env.__RealKidNotifyImpl = function(title, text, duration)
                 if win and type(win.Notify) == "function" then
                     local tText = type(tr) == "function" and tr(tostring(text or "")) or tostring(text or "")
-                    win:Notify({ Title = tostring(title or "RealKid Hub"), Text = tText, Duration = tonumber(duration) or 5 })
+                    win:Notify({ Title = tostring(title or "ThanhKieu Hub"), Text = tText, Duration = tonumber(duration) or 5 })
                 end
             end
         end
@@ -89710,7 +89710,7 @@ function RK.Hub_Main(__up)
         -- [UI Tab: Discord]
         ctx.env = mainWindow:AddTab({ Name = "Discord", Icon = "ⓘ" })
         ctx.env:AddParagraph({
-            Title = "RealKid Hub | Community",
+            Title = "ThanhKieu Hub | Community",
             Text = "Join our discord community to receive information about the next update",
         })
         ctx.env:Button({
@@ -95898,7 +95898,7 @@ function RK.Hub_Main(__up)
         ctx.textLabel()
         mainWindow:Notify({
             Title = "Script Đã Tải Xong",
-            Text = tr("Thank For Used RealKid Hub"),
+            Text = tr("Thank For Used ThanhKieu Hub"),
             Image = "rbxassetid://96220014754961",
             Duration = 5,
         })

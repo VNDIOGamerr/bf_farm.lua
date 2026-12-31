@@ -846,12 +846,18 @@ function Library:CreateWindow(o)
 	})
 	A(logo, "BackgroundColor3")
 	corner(logo, 999)
-	corner(new("ImageLabel", {
+	new("TextLabel", {
 		Size = UDim2.fromScale(1, 1),
 		BackgroundTransparency = 1,
-		Image = "rbxassetid://96220014754961",
+		BorderSizePixel = 0,
+		Text = "T",
+		Font = Theme.FontBold,
+		TextSize = 15,
+		TextColor3 = Color3.new(1, 1, 1),
+		TextXAlignment = Enum.TextXAlignment.Center,
+		TextYAlignment = Enum.TextYAlignment.Center,
 		Parent = logo,
-	}), 999)
+	})
 
 	local titleRow = new("Frame", {
 		Position = UDim2.new(0, 48, 0, 0),
@@ -1340,12 +1346,19 @@ function Library:CreateWindow(o)
 	})
 	corner(fab, 999)
 	local fabStroke = stroke(fab, Color3.new(1, 1, 1), 0, 1.5)
-	corner(new("ImageLabel", {
+	new("TextLabel", {
 		Size = UDim2.fromScale(1, 1),
 		BackgroundTransparency = 1,
-		Image = "rbxassetid://96220014754961",
+		BorderSizePixel = 0,
+		Text = "T",
+		Font = Theme.FontBold,
+		TextSize = 22,
+		TextColor3 = Color3.new(1, 1, 1),
+		TextXAlignment = Enum.TextXAlignment.Center,
+		TextYAlignment = Enum.TextYAlignment.Center,
+		ZIndex = 11,
 		Parent = fab,
-	}), 999)
+	})
 
 	if not isTouchDevice then
 		fab.MouseEnter:Connect(function()

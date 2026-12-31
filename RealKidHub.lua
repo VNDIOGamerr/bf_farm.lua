@@ -230,15 +230,15 @@ if not _okCG then CoreGui = nil end
 local Library = { Controls = {}, Flags = {}, Windows = {}, Version = "2.0" }
 
 local Theme = {
-	Background = Color3.fromRGB(27, 30, 36),
-	Sidebar = Color3.fromRGB(33, 37, 44),
-	Surface = Color3.fromRGB(38, 43, 51),
-	Element = Color3.fromRGB(48, 54, 64),
-	ElementHover = Color3.fromRGB(60, 67, 79),
-	Stroke = Color3.fromRGB(88, 98, 114),
-	Text = Color3.fromRGB(248, 249, 252),
-	SubText = Color3.fromRGB(205, 210, 222),
-	Off = Color3.fromRGB(69, 77, 91),
+	Background = Color3.fromRGB(46, 22, 36),
+	Sidebar = Color3.fromRGB(56, 27, 44),
+	Surface = Color3.fromRGB(68, 33, 53),
+	Element = Color3.fromRGB(86, 42, 68),
+	ElementHover = Color3.fromRGB(108, 54, 86),
+	Stroke = Color3.fromRGB(232, 118, 174),
+	Text = Color3.fromRGB(255, 246, 251),
+	SubText = Color3.fromRGB(238, 198, 218),
+	Off = Color3.fromRGB(115, 62, 92),
 	Success = Color3.fromRGB(68, 198, 132),
 	Warn = Color3.fromRGB(238, 182, 74),
 	Error = Color3.fromRGB(235, 87, 99),
@@ -247,13 +247,14 @@ local Theme = {
 }
 
 Library.Themes = {
+	Pink = { Color3.fromRGB(255, 105, 180), Color3.fromRGB(255, 158, 206) },
 	Violet = { Color3.fromRGB(124, 96, 246), Color3.fromRGB(98, 146, 246) },
 	Rose = { Color3.fromRGB(228, 92, 136), Color3.fromRGB(238, 142, 102) },
 	Emerald = { Color3.fromRGB(54, 190, 134), Color3.fromRGB(64, 158, 228) },
 	Sunset = { Color3.fromRGB(232, 106, 72), Color3.fromRGB(224, 68, 124) },
 	Ice = { Color3.fromRGB(96, 178, 238), Color3.fromRGB(154, 132, 236) },
 }
-Library.ThemeNames = { "Violet", "Rose", "Emerald", "Sunset", "Ice" }
+Library.ThemeNames = { "Pink", "Violet", "Rose", "Emerald", "Sunset", "Ice" }
 Library.EffectNames = { "None", "Snow", "Rain", "Sakura", "Stars", "Embers", "Bubbles", "Fireflies" }
 
 local TabIcons = {
@@ -454,7 +455,7 @@ function Library:CreateWindow(o)
 	o = o or {}
 	local name = o.Name or "ThanhKieu Hub"
 	local subtitle = o.Subtitle or "premium"
-	local themePair = Library.Themes[o.Theme or "Violet"] or Library.Themes.Violet
+	local themePair = Library.Themes[o.Theme or "Pink"] or Library.Themes.Pink
 	local accent = o.Accent or themePair[1]
 	local accent2 = o.Accent2 or themePair[2]
 	local toggleKey = o.ToggleKey or Enum.KeyCode.RightShift
@@ -482,7 +483,7 @@ function Library:CreateWindow(o)
 		Listening = false,
 		EffectsEnabled = effectsOn,
 		IsMobile = isTouchDevice,
-		ThemeName = o.Theme or "Violet",
+		ThemeName = o.Theme or "Pink",
 	}
 	env.__realkidHub = Window
 	table.insert(Library.Windows, Window)
@@ -1345,7 +1346,7 @@ function Library:CreateWindow(o)
 		Parent = gui,
 	})
 	corner(fab, 999)
-	local fabStroke = stroke(fab, Color3.new(1, 1, 1), 0, 1.5)
+	local fabStroke = stroke(fab, Theme.Stroke, 0, 1.5)
 	new("TextLabel", {
 		Size = UDim2.fromScale(1, 1),
 		BackgroundTransparency = 1,
@@ -1362,11 +1363,11 @@ function Library:CreateWindow(o)
 
 	if not isTouchDevice then
 		fab.MouseEnter:Connect(function()
-			tween(fabStroke, 0.15, { Color = Color3.new(1, 1, 1), Transparency = 0 })
+			tween(fabStroke, 0.15, { Color = Color3.fromRGB(255, 165, 210), Transparency = 0 })
 			tween(fab, 0.15, { BackgroundColor3 = Theme.Element })
 		end)
 		fab.MouseLeave:Connect(function()
-			tween(fabStroke, 0.18, { Color = Color3.new(1, 1, 1), Transparency = 0 })
+			tween(fabStroke, 0.18, { Color = Theme.Stroke, Transparency = 0 })
 			tween(fab, 0.18, { BackgroundColor3 = Theme.Surface })
 		end)
 	end
@@ -2795,28 +2796,28 @@ local function __Load_RedzV5()
         Darker = {
             Colors = {
                 Background = ColorSequence.new({
-                    ColorSequenceKeypoint.new(0.00, Color3.fromRGB(25, 25, 25)),
-                    ColorSequenceKeypoint.new(0.50, Color3.fromRGB(32.5, 32.5, 32.5)),
-                    ColorSequenceKeypoint.new(1.00, Color3.fromRGB(25, 25, 25)),
+                    ColorSequenceKeypoint.new(0.00, Color3.fromRGB(46, 22, 36)),
+                    ColorSequenceKeypoint.new(0.50, Color3.fromRGB(58, 28, 46)),
+                    ColorSequenceKeypoint.new(1.00, Color3.fromRGB(46, 22, 36)),
                 }),
-                Primary = Color3.fromRGB(88, 101, 242),
-                OnPrimary = Color3.fromRGB(61, 67, 135),
-                ScrollBar = Color3.fromRGB(1, 76, 105),
-                Stroke = Color3.fromRGB(45, 45, 45),
+                Primary = Color3.fromRGB(255, 105, 180),
+                OnPrimary = Color3.fromRGB(190, 72, 132),
+                ScrollBar = Color3.fromRGB(232, 118, 174),
+                Stroke = Color3.fromRGB(150, 70, 112),
                 Error = Color3.fromRGB(255, 102, 102),
-                Icons = Color3.fromRGB(232, 233, 235),
+                Icons = Color3.fromRGB(255, 235, 245),
                 JoinButton = Color3.fromRGB(37, 128, 69),
-                Link = Color3.fromRGB(40, 150, 255),
-                Dialog = { Background = Color3.fromRGB(28, 28, 28) },
-                Buttons = { Holding = Color3.fromRGB(34, 34, 34), Default = Color3.fromRGB(28, 28, 30) },
-                Border = { Holding = Color3.fromRGB(60, 60, 60), Default = Color3.fromRGB(38, 38, 38) },
+                Link = Color3.fromRGB(255, 140, 196),
+                Dialog = { Background = Color3.fromRGB(52, 25, 41) },
+                Buttons = { Holding = Color3.fromRGB(96, 46, 76), Default = Color3.fromRGB(70, 34, 55) },
+                Border = { Holding = Color3.fromRGB(255, 140, 196), Default = Color3.fromRGB(165, 78, 124) },
                 Text = {
-                    Default = Color3.fromRGB(255, 255, 255),
-                    Dark = Color3.fromRGB(200, 200, 200),
-                    Darker = Color3.fromRGB(175, 175, 175),
+                    Default = Color3.fromRGB(255, 246, 251),
+                    Dark = Color3.fromRGB(238, 198, 218),
+                    Darker = Color3.fromRGB(210, 165, 188),
                 },
-                Slider = { SliderBar = Color3.fromRGB(1, 76, 105), SliderNumber = Color3.fromRGB(232, 233, 235) },
-                Dropdown = { Holder = Color3.fromRGB(30, 30, 30) },
+                Slider = { SliderBar = Color3.fromRGB(255, 105, 180), SliderNumber = Color3.fromRGB(255, 240, 248) },
+                Dropdown = { Holder = Color3.fromRGB(58, 28, 46) },
             },
             Icons = {
                 Error = "rbxassetid://10709752996",
@@ -89696,7 +89697,7 @@ function RK.Hub_Main(__up)
         local mainWindow = ctx.createWindow(ctx.targetCFrame_516, {
             Name = "ThanhKieu Hub",
             Subtitle = "Blox Fruits",
-            Theme = "Ice",
+            Theme = "Pink",
             ToggleKey = Enum.KeyCode.LeftControl,
             Effects = false,
         })
